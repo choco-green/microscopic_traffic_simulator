@@ -1,0 +1,8 @@
+[package]
+name = "microscopic_traffic_simulator-cli"
+version = "0.1.0"
+edition = "2024"
+default-run = "microscopic_traffic_simulator-cli"
+
+[dependencies]
+microscopic_traffic_simulator = { path = "../.." }

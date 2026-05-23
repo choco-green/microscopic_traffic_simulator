@@ -1,0 +1,10 @@
+[package]
+name = "microscopic_traffic_simulator-gui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+microscopic_traffic_simulator = { path = "../.." }
+eframe = { version = "0.34", features = ["wgpu"] }
+rfd = "0.17"
+rand = { version = "0.10.0", features = ["thread_rng", "std_rng"] }
